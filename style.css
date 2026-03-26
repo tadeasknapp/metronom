@@ -1,0 +1,228 @@
+/* Globální styly pro celou stránku */
+/*
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #1e1e2f; /* Tmavě modré pozadí *//*
+    color: #f0f0f0; /* Světlý text *//*
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #8be9fd; /* Světle modrý nadpis *//*
+text-align: center;
+    width: 100%;
+}
+
+/* Styl pro hlavní box s ovládáním *//*
+.metronom-ovladani {
+    background-color: #282a36; /* Tmavší box *//*
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    width: 300px;
+}
+
+/* Styl pro zobrazení BPM *//*
+p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+#bpm-display {
+    font-size: 2.5em;
+    font-weight: bold;
+    display: block;
+    color: #ff79c6; /* Růžová barva pro číslo *//*
+}
+
+/* Styl pro posuvník (slider) *//*
+#bpm-slider {
+    width: 100%;
+    margin: 20px 0;
+    -webkit-appearance: none;
+    height: 8px;
+    background: #44475a;
+    border-radius: 4px;
+}
+
+/* Styl pro tlačítko *//*
+#start-stop-btn {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #50fa7b; /* Zelené tlačítko *//*
+    color: #282a36;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#start-stop-btn:hover {
+    background-color: #69ff96;
+}
+*/
+/* Základní nastavení stránky - Flexbox pro centrování */
+/* 1. Základní nastavení stránky (Tmavé pozadí) */
+/* Základní reset a font */
+/* Globální styly pro celou stránku */
+/* Globální styly pro celou stránku */
+/* Globální nastavení */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e2f; /* Tmavě modré pozadí */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Hlavní kontejner (karta) */
+
+.metronom-kontejner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #8be9fd; /* Světle modrý nadpis TikTak */
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+/* Ovládací box */
+.metronom-ovladani {
+    background-color: #282a36; /* Tmavě šedá karta */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 300px;
+    text-align: center;
+}
+
+/* Texty a popisky */
+p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+    color: #f8f8f2;
+}
+
+h3 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 1rem;
+    color: #f8f8f2;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #f8f8f2;
+}
+
+/* Číslo BPM - Růžové */
+#zobrazeni-bpm {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ff79c6;
+    display: block;
+    margin: 10px 0;
+}
+
+/* Posuvník (Slider) */
+#posuvnik-bpm {
+    width: 100%;
+    margin: 15px 0;
+    -webkit-appearance: none;
+    height: 8px;
+    background: #44475a;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#posuvnik-bpm::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ff79c6; /* Růžové kolečko */
+    cursor: pointer;
+}
+
+/* Tlačítko Spustit/Zastavit */
+#tlacitko-start-stop {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    background-color: #50fa7b; /* Zelená */
+    color: #282a36;
+    transition: background 0.2s;
+}
+
+#tlacitko-start-stop:hover {
+    filter: brightness(1.1);
+}
+
+/* Červená barva, když metronom běží (přidává JS) */
+#tlacitko-start-stop.hraje {
+    background-color: #ff5555; /* Červená */
+    color: white;
+    border: 1px solid white; /* Na tvém screenu je vidět rámeček */
+}
+
+/* Oddělovač */
+hr {
+    border: 0;
+    border-top: 1px solid #6272a4;
+    margin: 15px 0;
+}
+
+/* Checkbox Akcent */
+.obal-akcentu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.obal-akcentu label {
+    margin-bottom: 0; /* Zarovnání s checkboxem */
+    display: inline;
+}
+
+/* Dropdowny (Select) - Tmavý styl podle obrázku */
+select {
+    width: 100%;
+    padding: 8px;
+    background-color: #44475a; /* Tmavě šedá */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+/* Zelené číslo doby */
+#aktualni-doba {
+    color: #50fa7b;
+    font-weight: bold;
+}

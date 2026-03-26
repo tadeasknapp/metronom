@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTak - Tvůj metronom</title>
+    <link rel="icon" type="image/png" href="metronom_ikona.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="metronom-kontejner">
+        <h1>TikTak</h1>
+        <div class="metronom-ovladani">
+
+            <p>Tempo: <span id="zobrazeni-bpm">120</span> BPM</p>
+            <input type="range" id="posuvnik-bpm" min="40" max="240" value="120">
+
+            <button id="tlacitko-start-stop">Spustit</button>
+
+            <hr>
+
+            <h3>Nastavení</h3> <div class="obal-akcentu">
+                <input type="checkbox" id="prepinac-akcentu" checked>
+                <label for="prepinac-akcentu">Akcent na první dobu</label>
+            </div>
+
+            <label for="pocet-dob">Počet dob v taktu:</label>
+            <select id="pocet-dob">
+                <option value="4 - standartní 4/4" selected>4/4</option>
+                <option value="2 - polka">2/4</option>
+                <option value="3 - valčík">3/4</option>
+                <option value="6 - foxtrot">6/8</option>
+            </select>
+
+            <h3>Zvuk:</h3>
+            <select id="vyber-zvuku">
+                <option value="zakladni_klik">1. TikTak</option>
+                <option value="buben">2. Buben (Kick)</option>
+                <option value="cinel">3. Činel (Hi-Hat)</option>
+                <option value="triangl">4. Triangl</option>
+            </select>
+
+            <p class="obal-zobrazeni-doby">Doba: <span id="aktualni-doba">1</span></p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
